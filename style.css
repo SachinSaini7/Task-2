@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#main{
+    width: 100%;
+    height: 100%;
+}
+
+.content{
+    width: 55%;
+    height: 30%;
+    /* background-color: rgb(197, 164, 181); */
+    position: relative;
+    left: 50%;
+    top: 30%;
+    transform: translateX(-50%);
+    padding: 2% 3%;
+    display: flex;
+    flex-direction: column;
+    gap: 17%;
+}
+
+.circle-row{
+    width: 100%;
+    height: 3%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10%;
+}
+
+.circle-row .circle{
+    height: 18px;
+    width: 18px;
+    border-radius: 50%;
+    background-color: rgb(38, 165, 207)
+}
+
+.circle-row .circle:nth-child(1){
+    background-color: rgba(24, 197, 24, 0.548)
+}
+
+.line-row{
+    width: 100%;
+    height: 1.5%;
+    background-color: rgb(16, 195, 255);
+    display: flex;
+    justify-content: space-between;
+}
+
+.line-row .line{
+    width: 7%;
+    height: 140%;
+    background-color: rgba(38, 165, 207, 0.781);
+    border-radius: 30%;
+}
+
+.line-row .line:nth-child(1){
+    width: 4%;
+}
+
+.years-row{
+    width: 100%;
+    height: 10%;
+    /* background-color: aliceblue; */
+    display: flex;
+    justify-content: space-between;
+    padding: 0 9%;
+}
+
+.years-row h2{
+    font-size: 130%;
+    color: rgb(38, 165, 207);
+}
+
+.info-row{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: lightblue; */
+    padding: 0 0.1% 2% 3%;
+}
+
+.info-row .info{
+    width: 20%;
+}
+
+.info-row .info p{
+    width: 90%;
+    text-align: center;
+    line-height: 110%;
+}
+
+#target-p{
+    width: 180px;
+}
